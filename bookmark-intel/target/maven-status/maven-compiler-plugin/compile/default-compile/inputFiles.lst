@@ -1,0 +1,15 @@
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/BookmarkIntelApplication.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/config/FeatureProperties.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/model/Bookmark.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/model/BookmarkAnalysis.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/model/BookmarkEnrichment.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/model/BookmarkStatus.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/repo/BookmarkAnalysisRepository.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/repo/BookmarkEnrichmentRepository.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/repo/BookmarkRepository.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/service/BookmarkService.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/service/MockAnalysisService.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/service/MockEnrichmentService.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/util/UrlNormalizer.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/web/BookmarkController.java
+/workspace/bookmark-intel/src/main/java/com/example/bookmarkintel/web/dto/ShareRequest.java
