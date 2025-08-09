@@ -1,0 +1,17 @@
+com/example/bookmarkintel/config/FeatureProperties$Exa.class
+com/example/bookmarkintel/service/MockAnalysisService.class
+com/example/bookmarkintel/config/FeatureProperties$Ai.class
+com/example/bookmarkintel/web/dto/ShareRequest.class
+com/example/bookmarkintel/service/MockEnrichmentService.class
+com/example/bookmarkintel/model/BookmarkEnrichment.class
+com/example/bookmarkintel/repo/BookmarkEnrichmentRepository.class
+com/example/bookmarkintel/model/BookmarkStatus.class
+com/example/bookmarkintel/web/BookmarkController.class
+com/example/bookmarkintel/service/BookmarkService.class
+com/example/bookmarkintel/BookmarkIntelApplication.class
+com/example/bookmarkintel/util/UrlNormalizer.class
+com/example/bookmarkintel/config/FeatureProperties.class
+com/example/bookmarkintel/model/BookmarkAnalysis.class
+com/example/bookmarkintel/repo/BookmarkRepository.class
+com/example/bookmarkintel/repo/BookmarkAnalysisRepository.class
+com/example/bookmarkintel/model/Bookmark.class
